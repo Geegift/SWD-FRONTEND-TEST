@@ -1,0 +1,64 @@
+{
+  "pages": {
+    "home": "Home",
+    "welcome": "Welcome",
+    "test01_title": "Test 1",
+    "test01_desc": "Layout & Style",
+    "test02_title": "Test 2",
+    "test02_desc": "Form & Table"
+  },
+  "shapes": {
+    "move_shape": "Move Shape",
+    "move_position": "Move Position"
+  },
+  "buttons": {
+    "buttons": "Buttons",
+    "create": "CREATE",
+    "edit": "EDIT",
+    "delete": "DELETE",
+    "reset": "RESET",
+    "submit": "SUBMIT"
+  },
+  "form": {
+    "title": "Title",
+    "firstname": "Firstname",
+    "lastname": "Lastname",
+    "birthdate": "Birthday",
+    "nationality": "Nationality",
+    "citizenID": "CitizenID",
+    "gender": "Gender",
+    "mobilephone": "Mobile Phone",
+    "passportID": "Passport No",
+    "expectedSalary": "Expected Salary",
+    "placeholder_title": "Select Title",
+    "placeholder_firstname": "",
+    "placeholder_lastname": ""
+  },
+  "title": {
+    "mr": "Mr.",
+    "mrs": "Mrs.",
+    "ms": "Ms."
+  },
+  "nationality": {
+    "thai": "Thai",
+    "french": "French",
+    "american": "Amaerican"
+  },
+  "gender": {
+    "male": "Male",
+    "female": "Female",
+    "unsex": "Unsex"
+  },
+  "table": {
+    "select_all": "Select All",
+    "name": "Name",
+    "manage": "MANAGE",
+    "prev": "PREV",
+    "next": "NEXT"
+  },
+  "errors": {
+    "err_msg_title": "Please Select Title",
+    "err_msg_firstname": "Please input Firstname",
+    "err_msg_lastname": "Please input Lastname"
+  }
+}

@@ -1,0 +1,67 @@
+@use "../../styles/utils/variables" as utils;
+
+
+.triangleleft {
+    border-top: 40px solid transparent;
+    border-right: 80px solid map-get(utils.$shape-colors, triangle);
+    border-bottom: 40px solid transparent;
+}
+
+.triangleup {
+    border-left: 50px solid transparent;
+    border-right: 50px solid transparent;
+    border-bottom: 80px solid map-get(utils.$shape-colors, triangle);
+}
+
+.triangledown {
+    border-left: 50px solid transparent;
+    border-right: 50px solid transparent;
+    border-top: 80px solid map-get(utils.$shape-colors, triangle);
+}
+
+.triangleright {
+    border-top: 40px solid transparent;
+    border-left: 80px solid map-get(utils.$shape-colors, triangle);
+    border-bottom: 40px solid transparent;
+}
+
+.square {
+    width: 80px;
+    height: 80px;
+    background-color: map-get(utils.$shape-colors, square);
+}
+
+.circle {
+    width: 80px;
+    height: 80px;
+    background-color: map-get(utils.$shape-colors, circle);
+    border-radius: 50%;
+}
+
+.oval {
+    width: 120px;
+    height: 60px;
+    background-color: map-get(utils.$shape-colors, oval);
+    border-radius: 50%;
+}
+
+.trapezium {
+    width: 100px;
+    height: 0;
+    border-bottom: 60px solid map-get(utils.$shape-colors, trapezium);
+    border-left: 20px solid transparent;
+    border-right: 20px solid transparent;
+}
+
+.rectangle {
+    width: 120px;
+    height: 60px;
+    background-color: map-get(utils.$shape-colors, rectangle);
+}
+
+.parallelogram {
+    width: 100px;
+    height: 60px;
+    background-color: map-get(utils.$shape-colors, parallelogram);
+    transform: skew(20deg);
+}

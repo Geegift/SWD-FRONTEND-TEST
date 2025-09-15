@@ -1,0 +1,17 @@
+@use "../../styles/utils/variables" as *;
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+  border-bottom: $border-thin solid var(--border-color);
+  height: var(--navbar-height);
+  // background: var(--navbar-bg);
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: $spacing-md;
+}

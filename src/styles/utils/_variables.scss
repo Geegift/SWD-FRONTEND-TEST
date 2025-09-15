@@ -1,0 +1,63 @@
+//Colors
+$light-background: #ffffff;
+$light-foreground: #171717;
+$light-gradient-start: #6EDA78;
+$light-gradient-end: #FFA200;
+
+$dark-background: #0a0a0a;
+$dark-foreground: #ededed;
+$dark-gradient-start: #494949;
+$dark-gradient-end: #171717;
+
+$primary-color: #56dff1;
+$secondary-color: #ff6a95;
+
+$error-color: #ff4d4f;
+$success-color: #2bc967;
+$warning-color: #faad14;
+$info-color: #1890ff;
+
+$grey-color: #8c8c8c;
+$light-grey-color: #b9b9b9;
+
+// Border color
+$border-color-light: #eeeeee;
+$border-color-dark: #333333;
+
+$shape-colors: (
+  triangle: $grey-color,
+  square: $grey-color,
+  circle: $grey-color,
+  oval: $grey-color,
+  trapezium: $grey-color,
+  rectangle: $grey-color,
+  parallelogram: $grey-color
+);
+
+// Layout
+$navbar-height: 60px; 
+
+// Font sizes
+$font-xs: 10px;
+$font-sm: 12px;
+$font-md: 24px;
+$font-lg: 48px;
+
+
+// Spacing
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
+
+// Border
+$border-thin: 1px;
+$border-medium: 2px;
+$border-thick: 4px;
+
+// Border radius
+$radius-sm: 4px;
+$radius-md: 8px;
+$radius-lg: 16px;
+
